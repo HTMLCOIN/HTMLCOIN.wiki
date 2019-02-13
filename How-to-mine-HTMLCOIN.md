@@ -1,4 +1,8 @@
-# How to mine HTMLCOIN
+# Introduction
+
+When HTMLCOIN was first released, it was fair game to mine via CPU using `generate 1 9999999` in the debug console. Once the GPU miner was released by some clever developers, HTMLCOIN is now best mined using a GPU (Nvidia or OpenCL).
+
+# How to mine HTMLCOIN using GPU
 
 | Solo/Pool | Platform |
 | ------------ | :-------------: |
