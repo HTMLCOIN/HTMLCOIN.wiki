@@ -1,5 +1,3 @@
 Welcome to the HTMLCOIN wiki!
 
-***
-
-[How to mine HTMLCOIN](https://github.com/HTMLCOIN/HTMLCOIN/wiki/How-to-mine-HTMLCOIN)
+Look on the right side for tips and tricks for HTMLCOIN.
