@@ -9,13 +9,11 @@ Kindly check your wallet version if you are on older blockchain first of all upg
 * Inside the HTMLCOIN folder, take a backup of `wallet.dat` and `htmlcoin.conf` to your desktop. Also, keep a copy off your PC
 * Delete everything inside HTMLCOIN folder except for `wallet.dat` and `htmlcoin.conf` 
 
-
 # Install new wallet
 
 * Go to [HTMLCOIN wallets](https://htmlcoin.com/wallets/)
 * Install the appropriate version 
 * Start the wallet.
-
 
 ***
 
@@ -38,3 +36,7 @@ You can also use `zapwallettxes=2` but this is more destructive and you will los
 ### Wallet headers don't sync
 
 [Wallet headers dont sync and when they sync i loose my wallet coins #83](https://github.com/HTMLCOIN/HTMLCOIN/issues/83)
+
+### Seems like my wallet is stuck at 98.7%
+
+* In the QT Wallet, go to Windows, Info, click on debug.log file. The last few lines might tell you why you're stuck at 98.7%
