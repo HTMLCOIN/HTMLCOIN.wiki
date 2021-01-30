@@ -10,6 +10,9 @@ When HTMLCOIN was first released, it was fair game to mine via CPU using `genera
 | [OpenCL solo mining](https://github.com/sunk818/htmlmining/blob/master/amd.md)  | [![OpenCL](https://github.com/sunk818/htmlmining/raw/master/images/intel-amd.jpg)](https://github.com/sunk818/htmlmining/blob/master/amd.md) |
 | [Pool Mining](https://github.com/sunk818/htmlmining/blob/master/pool.md) | [![Pool](https://github.com/sunk818/htmlmining/raw/master/images/pool.jpg)](https://github.com/sunk818/htmlmining/blob/master/pool.md)  |
 
+# Pools
+* [e-waluty](http://htmlcoin.pool.e-waluty.net.pl)
+
 # Other Resources
 
 ### [HTMLCOIN GPU Hash Rates](https://github.com/sunk818/htmlmining/blob/master/hashrate/htmlcoin-gpu-hashrates.md)
