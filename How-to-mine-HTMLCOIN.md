@@ -9,7 +9,7 @@ HTMLCOIN is best mined using a GPU (Nvidia or OpenCL).
 | [Nvidia solo mining](https://github.com/sunk818/htmlmining/blob/master/nvidia.md) | [![Nvidia](https://github.com/sunk818/htmlmining/raw/master/images/nvidia.png)](https://github.com/sunk818/htmlmining/blob/master/nvidia.md) |
 | [OpenCL solo mining](https://github.com/sunk818/htmlmining/blob/master/amd.md)  | [![OpenCL](https://github.com/sunk818/htmlmining/raw/master/images/intel-amd.jpg)](https://github.com/sunk818/htmlmining/blob/master/amd.md) |
 
-# Pools | [![Pool](https://github.com/sunk818/htmlmining/raw/master/images/pool.jpg)](https://github.com/sunk818/htmlmining/blob/master/pool.md)  |
+# Pools [![Pool](https://github.com/sunk818/htmlmining/raw/master/images/pool.jpg)](https://github.com/sunk818/htmlmining/blob/master/pool.md)  
 * [e-waluty](http://htmlcoin.pool.e-waluty.net.pl)
 
 # Other Resources
