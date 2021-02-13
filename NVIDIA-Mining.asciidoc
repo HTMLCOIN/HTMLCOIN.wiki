@@ -1,6 +1,5 @@
 
-+
-+WINDOWS POOL MINING
+WINDOWS POOL MINING
 ccminer-x64.exe -a htmlcoin -o stratum+tcp://htmlcoin.pool.e-waluty.net.pl:1003/ ADDRESS -p pass -D
 
 WINDOWS SOLO MINING
