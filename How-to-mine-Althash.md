@@ -1,8 +1,5 @@
-# Introduction
 
-HTMLCOIN is best mined using a GPU (Nvidia or OpenCL).
-
-# How to mine HTMLCOIN using GPU
+# How to mine Althash using GPU
 
 | Solo/Pool | Platform |
 | ------------ | :-------------: |
