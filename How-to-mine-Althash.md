@@ -1,5 +1,4 @@
 
-# How to mine Althash using GPU
 
 | Solo/Pool | Platform |
 | ------------ | :-------------: |
