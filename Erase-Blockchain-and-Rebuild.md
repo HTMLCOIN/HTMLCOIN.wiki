@@ -1,4 +1,4 @@
-Our Current Wallet Version is V2.5.0.0 
+Our Current Wallet Version is V2.5.1
 
 Kindly check your wallet version if you are on older blockchain first of all upgrade the wallet with following steps:
 
