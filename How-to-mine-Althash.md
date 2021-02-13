@@ -1,9 +1,9 @@
 
 
-| Solo/Pool | Platform |
+| Link | Platform |
 | ------------ | :-------------: |
-| [Nvidia solo mining](https://github.com/HTMLCOIN/HTMLCOIN/wiki/NVIDIA-Mining) | [![Nvidia](https://github.com/sunk818/htmlmining/raw/master/images/nvidia.png)](https://github.com/HTMLCOIN/HTMLCOIN/wiki/NVIDIA-Mining) |
-| [OpenCL solo mining](https://github.com/HTMLCOIN/HTMLCOIN/wiki/OpenCL-Mining)  | [![OpenCL](https://github.com/sunk818/htmlmining/raw/master/images/intel-amd.jpg)](https://github.com/HTMLCOIN/HTMLCOIN/wiki/OpenCL-Mining) |
+| [Nvidia mining](https://github.com/HTMLCOIN/HTMLCOIN/wiki/NVIDIA-Mining) | [![Nvidia](https://github.com/sunk818/htmlmining/raw/master/images/nvidia.png)](https://github.com/HTMLCOIN/HTMLCOIN/wiki/NVIDIA-Mining) |
+| [OpenCL mining](https://github.com/HTMLCOIN/HTMLCOIN/wiki/OpenCL-Mining)  | [![OpenCL](https://github.com/sunk818/htmlmining/raw/master/images/intel-amd.jpg)](https://github.com/HTMLCOIN/HTMLCOIN/wiki/OpenCL-Mining) |
 
 # Pools [![Pool](https://github.com/sunk818/htmlmining/raw/master/images/pool.jpg)](https://github.com/sunk818/htmlmining/blob/master/pool.md)  
 * [e-waluty](http://htmlcoin.pool.e-waluty.net.pl)
