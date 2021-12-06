@@ -4,7 +4,7 @@ Windows
  - SOLO MINING
      - ./bfgminer.exe -S opencl:auto -o http://localhost:4889 -u USER -p PASSWORD --no-gbt
  - DOWNLOAD
-     - [https://github.com/denuoweb/bfgminer/releases/download/v1.0.0/bfgminerwindows-cryptojoehodler.zip](https://linkify.me/jHDL8Mu)
+     - [https://github.com/denuoweb/bfgminer/releases/download/v1.0.0/bfgminerwindows-cryptojoehodler.zip]
 
 Linux
  - POOL MINING
